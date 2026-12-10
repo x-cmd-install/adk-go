@@ -14,11 +14,11 @@ x install adk-go
 
 ## Code insight
 
-Total: **416,606** lines of code across **1277** files in the top 5 languages.
+Total: **422,617** lines of code across **1292** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 386,786 | 68,698 | 34,299 | 1074 |
+| Go | 392,797 | 69,352 | 34,739 | 1089 |
 | Json | 17,947 | 0 | 0 | 85 |
 | JavaScript | 8,964 | 305 | 311 | 106 |
 | Sh | 1,046 | 256 | 152 | 3 |
@@ -32,27 +32,27 @@ Total: **416,606** lines of code across **1277** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.9.0` (2026-12-01)
-- **Last commit**: 2026-12-09
+- **Latest**: `v2.9.1` (2026-12-09)
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 9,066 · **Forks**: 1,027 · **Open issues**: 677 · **Contributors**: 189
+- **Stars**: 9,075 · **Forks**: 1,029 · **Open issues**: 678 · **Contributors**: 189
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 1369 · **Open PRs**: 156 · **Closed issues**: 483 · **Open issues**: 194 · **Commits**: 1129
+- **Releases**: 31 · **Merged PRs**: 1386 · **Open PRs**: 132 · **Closed issues**: 497 · **Open issues**: 181 · **Commits**: 1143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 198 | 118 | 53 | 85 | 174 |
-| last60d | 2026-10-10 | 8 | 410 | 142 | 175 | 125 | 371 |
-| 90d | 2026-09-10 | 12 | 532 | 149 | 227 | 140 | 500 |
-| last180d | 2026-06-12 | 20 | 819 | 155 | 329 | 157 | 687 |
-| 360d | 2025-12-14 | 29 | 1118 | 156 | 421 | 177 | 871 |
-| last720d | 2024-12-19 | 30 | 1369 | 156 | 483 | 194 | 1129 |
+| 30d | 2026-11-10 | 4 | 207 | 102 | 56 | 76 | 188 |
+| last60d | 2026-10-11 | 9 | 420 | 122 | 183 | 115 | 385 |
+| 90d | 2026-09-11 | 13 | 543 | 127 | 238 | 128 | 514 |
+| last180d | 2026-06-13 | 21 | 836 | 131 | 341 | 146 | 701 |
+| 360d | 2025-12-15 | 30 | 1134 | 132 | 434 | 164 | 885 |
+| last720d | 2024-12-20 | 31 | 1386 | 132 | 497 | 181 | 1143 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for adk-go lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:35:14Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:54:08Z._
