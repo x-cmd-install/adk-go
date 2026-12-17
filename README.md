@@ -14,11 +14,11 @@ x install adk-go
 
 ## Code insight
 
-Total: **442,027** lines of code across **1317** files in the top 5 languages.
+Total: **442,327** lines of code across **1317** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 409,123 | 71,662 | 35,994 | 1114 |
+| Go | 409,423 | 71,682 | 36,003 | 1114 |
 | Json | 21,031 | 0 | 0 | 85 |
 | JavaScript | 8,964 | 305 | 311 | 106 |
 | Sh | 1,046 | 256 | 152 | 3 |
@@ -37,22 +37,22 @@ Total: **442,027** lines of code across **1317** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,096 · **Forks**: 987 · **Open issues**: 701 · **Contributors**: 195
+- **Stars**: 9,099 · **Forks**: 984 · **Open issues**: 703 · **Contributors**: 195
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 1439 · **Open PRs**: 115 · **Closed issues**: 517 · **Open issues**: 184 · **Commits**: 1183
+- **Releases**: 34 · **Merged PRs**: 1442 · **Open PRs**: 116 · **Closed issues**: 519 · **Open issues**: 184 · **Commits**: 1186
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 7 | 190 | 84 | 61 | 74 | 166 |
-| last60d | 2026-10-17 | 10 | 423 | 102 | 177 | 113 | 398 |
-| 90d | 2026-09-17 | 14 | 573 | 109 | 252 | 128 | 543 |
-| last180d | 2026-06-19 | 24 | 856 | 114 | 356 | 148 | 734 |
-| 360d | 2025-12-21 | 32 | 1184 | 115 | 453 | 167 | 923 |
-| last720d | 2024-12-26 | 34 | 1439 | 115 | 517 | 184 | 1183 |
+| 30d | 2026-11-17 | 6 | 182 | 85 | 59 | 74 | 169 |
+| last60d | 2026-10-18 | 10 | 423 | 103 | 176 | 114 | 401 |
+| 90d | 2026-09-18 | 14 | 574 | 110 | 254 | 128 | 546 |
+| last180d | 2026-06-20 | 24 | 858 | 115 | 358 | 148 | 737 |
+| 360d | 2025-12-22 | 32 | 1187 | 116 | 454 | 167 | 926 |
+| last720d | 2024-12-27 | 34 | 1442 | 116 | 519 | 184 | 1186 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for adk-go lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:13:04Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:22:35Z._
