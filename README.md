@@ -37,22 +37,22 @@ Total: **451,942** lines of code across **1334** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,102 · **Forks**: 991 · **Open issues**: 712 · **Contributors**: 196
+- **Stars**: 9,106 · **Forks**: 993 · **Open issues**: 716 · **Contributors**: 196
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 1470 · **Open PRs**: 109 · **Closed issues**: 531 · **Open issues**: 181 · **Commits**: 1210
+- **Releases**: 36 · **Merged PRs**: 1470 · **Open PRs**: 117 · **Closed issues**: 531 · **Open issues**: 185 · **Commits**: 1210
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 8 | 193 | 80 | 60 | 71 | 193 |
-| last60d | 2026-10-20 | 12 | 442 | 98 | 183 | 112 | 425 |
-| 90d | 2026-09-20 | 16 | 602 | 103 | 266 | 125 | 570 |
-| last180d | 2026-06-22 | 26 | 880 | 108 | 370 | 144 | 761 |
-| 360d | 2025-12-24 | 34 | 1214 | 109 | 464 | 164 | 950 |
-| last720d | 2024-12-29 | 36 | 1470 | 109 | 531 | 181 | 1210 |
+| 30d | 2026-11-20 | 7 | 185 | 88 | 55 | 75 | 193 |
+| last60d | 2026-10-21 | 12 | 434 | 105 | 175 | 114 | 425 |
+| 90d | 2026-09-21 | 16 | 600 | 111 | 264 | 128 | 570 |
+| last180d | 2026-06-23 | 26 | 878 | 116 | 370 | 148 | 761 |
+| 360d | 2025-12-25 | 34 | 1214 | 117 | 464 | 168 | 950 |
+| last720d | 2024-12-30 | 36 | 1470 | 117 | 531 | 185 | 1210 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for adk-go lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:36:00Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:18:46Z._
