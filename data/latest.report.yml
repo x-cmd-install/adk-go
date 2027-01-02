@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.11.0"
   latestRelease: "v2.11.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:15:06Z
+  collectedAt: 2027-01-02T06:46:20Z
 timeline:
   created: 2025-05-05
   lastCommit: 2026-12-30
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-18
   lastPrerelease: 
 popularity:
-  star: 9153
+  star: 9155
   watcher: 65
-  fork: 1032
+  fork: 1039
   release: 36
   contributor: 216
-  pullRequest: 2455
-  issue: 877
+  pullRequest: 2464
+  issue: 883
 language:
   Go: 20371920
   Shell: 61299
@@ -32,63 +32,63 @@ language:
 totalBytes: 20494956
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 6
-    mergedPR: 206
-    openPR: 150
-    closedIssue: 94
-    openIssue: 127
+    mergedPR: 203
+    openPR: 158
+    closedIssue: 93
+    openIssue: 130
     commit: 222
   last60d:
-    since: 2026-11-02
-    release: 12
-    mergedPR: 460
-    openPR: 176
-    closedIssue: 194
-    openIssue: 188
+    since: 2026-11-03
+    release: 11
+    mergedPR: 452
+    openPR: 185
+    closedIssue: 189
+    openIssue: 192
     commit: 499
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 15
-    mergedPR: 655
-    openPR: 183
+    mergedPR: 651
+    openPR: 192
     closedIssue: 322
-    openIssue: 202
+    openIssue: 208
     commit: 622
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 24
-    mergedPR: 960
-    openPR: 189
+    mergedPR: 958
+    openPR: 198
     closedIssue: 448
-    openIssue: 225
+    openIssue: 231
     commit: 866
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 34
-    mergedPR: 1319
-    openPR: 190
+    mergedPR: 1317
+    openPR: 199
     closedIssue: 545
-    openIssue: 245
+    openIssue: 251
     commit: 1062
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 36
     mergedPR: 1579
-    openPR: 190
+    openPR: 199
     closedIssue: 615
-    openIssue: 262
+    openIssue: 268
     commit: 1328
 total:
   release: 36
   mergedPR: 1579
-  openPR: 190
+  openPR: 199
   closedIssue: 615
-  openIssue: 262
+  openIssue: 268
   commit: 1328
 ---
 path: /home/runner/.x-repo/github.com/google/adk-go
-collectedAt: 2027-01-01T07:15:13Z
+collectedAt: 2027-01-02T06:46:24Z
 loc:
   Go:
     code: 458110
